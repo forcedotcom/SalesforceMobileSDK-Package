@@ -64,7 +64,7 @@ module.exports = {
             iosDevelopmentPlugin: {
                 sdkVersion: '14.1.0',
                 branch: 'dev141',
-                repoUri: 'https://github.com/forcedotcom/SalesforceMobileSDK-CordovaPlugin#923f96b6291e22d05739bca9e1b3dc664672b549'
+                repoUri: 'https://github.com/forcedotcom/SalesforceMobileSDK-CordovaPlugin#a6fc9ad24ce45b98861f9bcf3783ca86261194c1'
             },
             minVersion: '13.0.0',
 //             pluginRepoUri: 'salesforce-mobilesdk-cordova-plugin@v' + VERSION, // GA
